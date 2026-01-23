@@ -225,6 +225,48 @@
     padding-bottom:0px ;
     margin-bottom: 0px;
 }
+/* why choosen section design */
+#Screenshot{
+    width: 60px;
+    height: 60px;
+}
+.choose{
+    background-color: rgba(35, 14, 61, 1);
+    padding: 120px 200px 120px 200px;
+    color: #FFFFFF;
+}
+.choose-h{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+}
+.card-box-1{
+    grid-area: card-box-1;
+    border: 1px solid green;
+}
+.card-box-2{
+    grid-area: card-box-2;
+    border: 1px solid green;
+}
+.card-box-3{
+    grid-area: card-box-3;
+    border: 1px solid green;
+}
+.card-box-4{
+    grid-area: card-box-4;
+    border: 1px solid green;
+}
+.card-box-5{
+    grid-area: card-box-5;
+    border: 1px solid green;
+}
+.card-container{
+    display: grid;
+    grid-template-areas: "card-box-1 card-box-2 card-box-2"
+                         "card-box-1 card-box-3 card-box-3"
+                         "card-box-4 card-box-4 card-box-5" ;
+                         
+}
 /* responsive design */
 @media screen and (max-width: 576px) {
     .navbar {
