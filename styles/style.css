@@ -20,6 +20,11 @@
 .bg-color {
     background-color: #1A0B2E;
 }
+.btn-animation:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4);
+    cursor: pointer;
+}
 
 /* nav styles */
 .navbar {
